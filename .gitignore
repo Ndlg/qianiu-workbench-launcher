@@ -1,0 +1,15 @@
+dist/
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.log
+*.tmp
+*.bak
+
+# Local diagnostics and test output
+accounts_test.json
+refund_batch_test.json
+before_save_choice.csv
+screen_test*.png
